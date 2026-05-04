@@ -2,46 +2,134 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Personal Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Registration Form</title>
+    <style>
+        /* Internal CSS Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .form-container {
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 350px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        /* Styling for text, date, and select inputs */
+        input[type="text"], 
+        input[type="date"], 
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Ensures padding doesn't affect width */
+        }
+
+        /* Inline styling for radio buttons */
+        .form-group input[type="radio"] {
+            margin-right: 5px;
+        }
+
+        .form-group label[for="m"], 
+        .form-group label[for="f"],
+        .form-group label[for="o"] {
+            display: inline;
+            margin-right: 15px;
+            font-weight: normal;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button[type="submit"] {
+            background-color: #28a745;
+            color: white;
+        }
+
+        button[type="reset"] {
+            background-color: #dc3545;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Header Section -->
-    <header>
-        <h1>Welcome to My Profile</h1>
-        <hr>
-    </header>
-
-    <!-- Bio Section -->
-    <section>
-        <h2>About Me</h2>
-        <!-- Replace 'profile.jpg' with your actual image path -->
-        <img src="Hanumant profimage2026-04-18 at 2.45.00 PM.jpeg" alt="My Profile Picture" width="150">
-        
-        <p>Hi! My name is <b>Hanumant</b>. I am a student currently learning <i>web development</i>. I love solving problems and building things for the internet.</p>
-    </section>
-
-    <!-- Details Section -->
-    <section>
-        <h3>Personal Details</h3>
-        <ul>
-            <li><strong>Education:</strong> Bachelor of business administration</li>
-            <li><strong>Skills:</strong> HTML, CSS, JavaScript</li>
-            <li><strong>Hobbies:</strong> Coding, Reading, Photography</li>
-        </ul>
-    </section>
-
-    <!-- Contact Section -->
-    <section>
-        <h3>Get in Touch</h3>
-        <p>You can reach me via email at: <a href="mailto:hanumantsinghh06@email.com">hanumantsinghh06@email.com</a></p>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <hr>
-        <p>&copy; 2023 Hanumant. All rights reserved.</p>
-    </footer>
+<div class="form-container">
+    <h2>Member Registration</h2>
+    <form>
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+        </div>
+        <div class="form-group">
+            <label>Gender</label>
+            <input type="radio" id="m" name="gen" value="m">
+            <label for="m">M</label>
+            <input type="radio" id="f" name="gen" value="f">
+            <label for="f">F</label>
+            <input type="radio" id="o" name="gen" value="o">
+            <label for="o">O</label>
+        </div>
+        <div class="form-group">
+            <label for="country">Country</label>
+            <select id="country">
+                <option>Pakistan</option>
+                <option>India</option>
+            </select>
+        </div>
+        <div class="button-group">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</div>
 
 </body>
 </html>
